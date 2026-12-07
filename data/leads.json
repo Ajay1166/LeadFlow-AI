@@ -1,0 +1,57 @@
+[
+  {
+    "id": "L-101",
+    "name": "Kabir Shah",
+    "company": "BrightPath Consulting",
+    "status": "Qualified",
+    "note": "Wants a demo by Monday, 7 Dec. The decision-maker will join.",
+    "email": null,
+    "phone": null,
+    "last_contact": "2026-12-01",
+    "next_followup": "2026-12-02"
+  },
+  {
+    "id": "L-102",
+    "name": "Mira Joshi",
+    "company": "EchoWorks",
+    "status": "New",
+    "note": "Needs a studio for 4 sessions next week. Asked about availability.",
+    "email": null,
+    "phone": null,
+    "last_contact": "2026-12-04",
+    "next_followup": null
+  },
+  {
+    "id": "L-103",
+    "name": "Riya Shah",
+    "company": "Northstar Media",
+    "status": "Contacted",
+    "note": "Exploring options for next quarter. Asked for a portfolio.",
+    "email": null,
+    "phone": null,
+    "last_contact": "2026-11-20",
+    "next_followup": null
+  },
+  {
+    "id": "L-104",
+    "name": "Aarav Mehta",
+    "company": "PixelNest Studio",
+    "status": "New",
+    "note": "Wants 20+ podcast episodes per month and asked for pricing.",
+    "email": "aarav@pixelnest.in",
+    "phone": "+91 98765 43210",
+    "last_contact": "2026-12-03",
+    "next_followup": "2026-12-05"
+  },
+  {
+    "id": "L-105",
+    "name": "Aarav Mehta",
+    "company": "PixelNest Studio",
+    "status": "New",
+    "note": "Submitted the form again.",
+    "email": "aarav@pixelnest.in",
+    "phone": "+91 98765 43210",
+    "last_contact": "2026-12-04",
+    "next_followup": null
+  }
+]
